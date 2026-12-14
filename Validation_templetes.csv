@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Duplicates removed,0,0,PASS
+T02,No missing dates in clean data,0,0,PASS
+T03,No missing prices in clean data,0,0,PASS
+T04,Reconciliation (clean + quarantined = deduplicated),500,500,PASS
