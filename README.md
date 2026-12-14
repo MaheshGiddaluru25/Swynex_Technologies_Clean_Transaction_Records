@@ -10,7 +10,7 @@ Excel (used only to cross-check the results)
 
 ## Files
 
-Role	File
+# Role	                                                  # File
 Original input (never modified)	                          Raw_Data.csv (525 rows)
 Working notebook	                                        (your notebook name, e.g. data_cleaning.ipynb)
 Clean data	                                              Retail_sales_cleaned.csv (483 rows, with a Revenue column)
