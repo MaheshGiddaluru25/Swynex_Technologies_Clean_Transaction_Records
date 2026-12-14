@@ -1,0 +1,8 @@
+issue_id,issue_type,column_name,records_affected,action_taken,status
+DQ01,Exact Duplicate Rows,All Columns,25,Removed exact duplicates; kept first occurrence,Resolved
+DQ02,Missing Dates,date,0,Quarantined affected records,Quarantined
+DQ03,Invalid Dates,date,10,Quarantined affected records,Quarantined
+DQ04,Missing Unit Prices,unit_price,8,Quarantined affected records,Quarantined
+DQ05,Repeated Order IDs (after dedup),order_id,0,"Inspected; none found, no distinct transactions removed",Reviewed
+DQ06,Overlapping Date and Price Issues,"date, unit_price",1,Counted overlapping records only once,Documented
+DQ07,Total Unique Quarantined Records,"date, unit_price",17,Quarantined (invalid + missing - overlap),Quarantined
